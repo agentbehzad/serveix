@@ -1,0 +1,25 @@
+{
+  "name": "geolib",
+  "version": "4.0.2",
+  "description": "Library to provide basic geospatial operations like distance calculation, decoding of sexagesimal coordinates etc.",
+  "license": "MIT",
+  "author": "Manuel Bieh",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/manuelbieh/geolib.git"
+  },
+  "homepage": "https://manuelbieh.github.io/geolib/",
+  "private": true,
+  "type": "commonjs",
+  "main": "./src/index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0",
+    "@types/node": "^22.0.0"
+  },
+  "x-serveix-vendored": "Trimmed package.json for vendored source; see SOURCE.md"
+}

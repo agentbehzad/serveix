@@ -1,0 +1,55 @@
+{
+  "name": "@openai/guardrails",
+  "version": "0.3.0",
+  "description": "OpenAI Guardrails: A TypeScript framework for building safe and reliable AI systems",
+  "main": "src/index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "guardrails",
+    "ai",
+    "safety",
+    "validation",
+    "typescript",
+    "openai"
+  ],
+  "author": "OpenAI",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/openai/openai-guardrails-js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/openai/openai-guardrails-js/issues"
+  },
+  "homepage": "https://openai.github.io/openai-guardrails-js/",
+  "dependencies": {
+    "@openai/agents": "^0.17.2",
+    "openai": "^7.9.0",
+    "zod": "^4.5.4"
+  },
+  "devDependencies": {
+    "@types/node": "^26.4.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.2.2",
+    "vitest": "^5.0.0"
+  },
+  "engines": {
+    "node": "^22.13.0 || >=24.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "overrides": {
+    "@modelcontextprotocol/sdk": {
+      "@hono/node-server": "^1.19.17"
+    },
+    "vitepress": {
+      "vite": "^6.4.3"
+    }
+  },
+  "private": true,
+  "x-serveix-vendored": "Trimmed package.json for vendored source; see SOURCE.md"
+}
