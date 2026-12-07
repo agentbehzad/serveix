@@ -1,0 +1,15 @@
+{
+  "//": "Extend this from the app's tsconfig.json:  { \"extends\": \"./vendor/tsconfig.paths.json\" }  (or copy the `paths`). Aliases point at the vendored TypeScript sources.",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@vendor/jalaali-js": ["jalaali-js/src/index.ts"],
+      "@vendor/rrule": ["rrule/src/index.ts"],
+      "@vendor/geolib": ["geolib/src/index.ts"],
+      "@vendor/monopay": ["monopay/src/index.ts"],
+      "@vendor/guardrails": ["openai-guardrails-js/src/index.ts"],
+      "@vendor/slots": ["caldiy-slots/src/slots.ts"],
+      "@vendor/date-ranges": ["caldiy-slots/src/date-ranges.ts"]
+    }
+  }
+}

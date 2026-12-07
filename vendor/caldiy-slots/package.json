@@ -1,0 +1,21 @@
+{
+  "name": "@serveix/caldiy-slots",
+  "version": "0.0.0-vendored",
+  "private": true,
+  "description": "Availability date-range + slot generation engine vendored from Cal.diy (MIT). See SOURCE.md.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/slots.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "TZ=UTC vitest run"
+  },
+  "dependencies": {
+    "dayjs": "^1.11.13"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
